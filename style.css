@@ -1,0 +1,33 @@
+#bg{
+    color: white;
+    background-color: blue;
+    height: 700px;
+    font-size:60px ;
+    text-align: center;
+    align-content: center;
+}
+#bi{
+    color: white;
+    background-image:url(autumn-8575920_1280\ \(1\).jpg);
+    height: 700px;
+    font-size:60px ;
+    text-align: center;
+    align-content: center;
+    background-repeat:repeat;
+    background-attachment: scroll;
+}
+#gr{
+    text-align: center;
+    align-content: center;
+    background-image: linear-gradient(to right bottom, white,rgb(22, 242, 238),rgb(26, 26, 194),purple);
+    height: 700px;
+    font-size: 60px;
+}
+.gr{
+    font-size: 60px;
+    text-align: center;
+    align-content: center;
+   background-image:radial-gradient(rgb(11, 249, 11),rgb(104, 230, 255),rgb(220, 21, 220));
+    height: 700px;
+}
+
